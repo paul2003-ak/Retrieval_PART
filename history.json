@@ -1,0 +1,33 @@
+{
+  "0c02713c-6049-4e62-a0d2-c969e0c83ded": {
+    "sessionId": "0c02713c-6049-4e62-a0d2-c969e0c83ded",
+    "title": "What is the current weather of kolkata ?",
+    "createdAt": "2026-02-22T16:43:13.826Z",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the current weather of kolkata ?"
+      },
+      {
+        "role": "assistant",
+        "content": "Current weather in Kolkata (as of the latest update in the context):\n\n- Time: 2026‑02‑22 22:00 (local time)\n- Temperature: 25.2 °C (77.4 °F)\n- Feels like: 26.4 °C (79.5 °F)\n- Condition: Mist\n- Humidity: 61 %\n- Wind: 15.8 kph (SSW) with a gust of 29.3 kph\n- Atmospheric pressure: 1009 mb (29.8 in)\n- Visibility: 2.8 km (1 mile)\n- UV index: 0.0\n\nIf you need a forecast beyond this moment or more detailed hourly updates, let me know."
+      },
+      {
+        "role": "user",
+        "content": "Under what conditions is an agriculturist exempt from paying tax?"
+      },
+      {
+        "role": "assistant",
+        "content": "An agriculturist is exempt from paying motor‑vehicle tax when the following conditions are all satisfied:\n\n1. The owner or person in control is an agriculturist.  \n2. The vehicle is specifically designed for agricultural operations (such as tilling, sowing, harvesting, crushing, transport of manure, seeds, insecticides, or agricultural produce).  \n3. The vehicle is used only for those agricultural operations on the owner’s own land – it must not be used for any other purpose or for operations unrelated to the owner’s land.\n\nThese criteria are laid out in the relevant exemption provision: “Where the registered owner or the person having possession or control of a motor vehicle is an agriculturist and that motor vehicle has been designed for agricultural operations and is used solely for such operations in relation to his own land then, that vehicle shall be exempt from the payment of the tax.” (Section 13, subsection 1)."
+      },
+      {
+        "role": "user",
+        "content": "Hello how are you"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello! I’m doing well, thank you for asking. How are you today?"
+      }
+    ]
+  }
+}
